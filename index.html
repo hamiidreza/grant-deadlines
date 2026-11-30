@@ -61,9 +61,9 @@ a { color: var(--eu); }
 /* Header */
 header { padding: 3rem 0 1.5rem; }
 h1 {
-  font: 400 clamp(2.6rem, 7vw, 4.2rem)/1 var(--serif);
+  font: 600 clamp(2.2rem, 6vw, 3.4rem)/1.05 var(--sans);
   margin: 0 0 .75rem;
-  letter-spacing: -.01em;
+  letter-spacing: -.02em;
 }
 .lede { margin: 0; color: var(--muted); max-width: 38rem; }
 .tz { margin: .5rem 0 0; font-size: .875rem; color: var(--muted); }
@@ -198,6 +198,7 @@ footer { padding: 3rem 0 4rem; font-size: .875rem; color: var(--muted); }
     <h1>Grant deadlines</h1>
     <p class="lede">Research funding calls from the EU and Danish foundations, sorted by when they close. Fork it, filter it, and send a pull request when a date changes.</p>
     <p class="tz" id="tz"></p>
+    <p class="tz" id="updated" hidden></p>
   </header>
 
   <section class="strip" aria-label="Deadlines over the next 12 months">
@@ -427,8 +428,28 @@ function downloadIcs(c) {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
-fetch("calls.yml", { cache: "no-cache" })
-  .then(r => { if (!r.ok) throw new Error(`calls.yml returned ${r.status}`); return r.text(); })
+// "Last update": date of the latest commit that touched calls.yml,
+// falling back to the file's Last-Modified header if the GitHub API is unavailable.
+const fmtUpdated = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" });
+function showUpdated(date) {
+  if (!date || isNaN(date)) return;
+  const el = document.getElementById("updated");
+  el.textContent = `Last update: ${fmtUpdated.format(date)}`;
+  el.hidden = false;
+}
+let headerDate = null;
+fetch(`https://api.github.com/repos/${REPO}/commits?path=calls.yml&per_page=1`)
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(commits => showUpdated(new Date(commits[0].commit.committer.date)))
+  .catch(() => callsLoaded.finally(() => showUpdated(headerDate)));
+
+const callsLoaded = fetch("calls.yml", { cache: "no-cache" })
+  .then(r => {
+    if (!r.ok) throw new Error(`calls.yml returned ${r.status}`);
+    const lm = r.headers.get("Last-Modified");
+    if (lm) headerDate = new Date(lm);
+    return r.text();
+  })
   .then(text => {
     calls = (jsyaml.load(text) || []).map(c => ({
       ...c,
