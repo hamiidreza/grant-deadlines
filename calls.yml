@@ -27,3 +27,199 @@
   amount: Up to €1.5M for 5 years
   link: https://erc.europa.eu/apply-grant/starting-grant
   note: PhD defended no more than 10 years before 1 January 2027.
+
+- id: erc-cog-2027
+  title: ERC Consolidator Grant 2027
+  funder: European Research Council
+  region: eu
+  kind: public
+  type: individual
+  stage: [mid]
+  deadline: 2027-01-12T17:00:00+01:00
+  status: confirmed
+  amount: Up to €2M for 5 years
+  link: https://erc.europa.eu/apply-grant/consolidator-grant
+  note: PhD defended 5–15 years before 1 January 2027. At most one StG and one CoG per career.
+
+- id: erc-syg-2027
+  title: ERC Synergy Grant 2027
+  funder: European Research Council
+  region: eu
+  kind: public
+  type: consortium
+  stage: [mid, senior]
+  deadline: 2027-05-11T17:00:00+02:00
+  status: confirmed
+  amount: Up to €10M for 6 years
+  link: https://erc.europa.eu/apply-grant/synergy-grant
+  note: 2–4 Principal Investigators. AdG and ERC Plus 2026 applicants may not apply.
+
+- id: erc-adg-2027
+  title: ERC Advanced Grant 2027
+  funder: European Research Council
+  region: eu
+  kind: public
+  type: individual
+  stage: [senior]
+  deadline: 2027-08-26T17:00:00+02:00
+  status: confirmed
+  amount: Up to €2.5M for 5 years
+  link: https://erc.europa.eu/apply-grant/advanced-grant
+
+- id: erc-plus-2027
+  title: ERC Plus Grant 2027
+  funder: European Research Council
+  region: eu
+  kind: public
+  type: individual
+  deadline: 2027-09-01T17:00:00+02:00
+  status: confirmed
+  link: https://erc.europa.eu/news-events/news/new-erc-work-programme-sets-out-2027-funding-opportunities
+  note: New scheme in Work Programme 2027. Check the work programme for eligibility.
+
+- id: erc-stg-2028
+  title: ERC Starting Grant 2028
+  funder: European Research Council
+  region: eu
+  kind: public
+  type: individual
+  stage: [early]
+  deadline: 2027-10-13T17:00:00+02:00
+  status: estimated
+  amount: Up to €1.5M for 5 years
+  link: https://erc.europa.eu/apply-grant/starting-grant
+  note: Usually mid-October. Confirmed when Work Programme 2028 is published (around July 2027).
+
+# ---------- Marie Skłodowska-Curie Actions ----------
+
+- id: msca-dn-2026
+  title: MSCA Doctoral Networks 2026
+  funder: European Commission (MSCA)
+  region: eu
+  kind: public
+  type: consortium
+  stage: [mid, senior]
+  deadline: 2026-11-24T17:00:00+01:00
+  status: confirmed
+  link: https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks
+  note: Consortium of organisations from at least three countries.
+
+- id: msca-cofund-2027
+  title: MSCA COFUND 2027 (doctoral)
+  funder: European Commission (MSCA)
+  region: eu
+  kind: public
+  type: institutional
+  deadline: 2027-04-06T17:00:00+02:00
+  status: indicative
+  link: https://marie-sklodowska-curie-actions.ec.europa.eu/actions/cofund
+  note: Applied for by institutions to co-fund doctoral programmes.
+
+- id: msca-cefs-2027
+  title: MSCA Choose Europe for Science 2027 (postdoctoral)
+  funder: European Commission (MSCA)
+  region: eu
+  kind: public
+  type: institutional
+  deadline: 2027-04-06T17:00:00+02:00
+  status: indicative
+  link: https://marie-sklodowska-curie-actions.ec.europa.eu/actions/cofund
+  note: Institutional postdoctoral programmes.
+
+- id: msca-se-2027
+  title: MSCA Staff Exchanges 2027
+  funder: European Commission (MSCA)
+  region: eu
+  kind: public
+  type: consortium
+  stage: [postdoc, early, mid, senior]
+  deadline: 2027-04-15T17:00:00+02:00
+  status: indicative
+  link: https://marie-sklodowska-curie-actions.ec.europa.eu/actions/staff-exchanges
+
+- id: msca-citizens-2027
+  title: MSCA and Citizens 2027
+  funder: European Commission (MSCA)
+  region: eu
+  kind: public
+  type: institutional
+  deadline: 2027-06-08T17:00:00+02:00
+  status: indicative
+  amount: About €100k–€350k per project
+  link: https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-curie-actions/msca-and-citizens_en
+  note: Public outreach events such as European Researchers' Night.
+
+- id: msca-pf-2027
+  title: MSCA Postdoctoral Fellowships 2027
+  funder: European Commission (MSCA)
+  region: eu
+  kind: public
+  type: individual
+  stage: [phd, postdoc]
+  deadline: 2027-09-08T17:00:00+02:00
+  status: indicative
+  link: https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships
+  note: PhD required by the deadline; at most 8 years of research experience after it. Mobility rule applies.
+
+- id: msca-dn-2027
+  title: MSCA Doctoral Networks 2027
+  funder: European Commission (MSCA)
+  region: eu
+  kind: public
+  type: consortium
+  stage: [mid, senior]
+  deadline: 2027-11-23T17:00:00+01:00
+  status: indicative
+  link: https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-doctoral-networks-2027
+
+# ---------- Denmark: public ----------
+
+- id: dff-sapere-aude-2027
+  title: "Sapere Aude: DFF-Research Leader 2027"
+  funder: Independent Research Fund Denmark (DFF)
+  region: dk
+  kind: public
+  type: individual
+  stage: [early]
+  deadline: 2027-10-06T12:00:00+02:00
+  status: estimated
+  link: https://dff.dk/en/apply-for-funding/see-what-you-can-apply-for/current-funding-opportunities
+  note: Usually early to mid October. DFF publishes its yearly calls in spring.
+
+- id: dff-fp1-2027
+  title: DFF-Research Project 1 (autumn 2027)
+  funder: Independent Research Fund Denmark (DFF)
+  region: dk
+  kind: public
+  type: individual
+  stage: [postdoc, early, mid, senior]
+  deadline: 2027-10-05T12:00:00+02:00
+  status: estimated
+  link: https://dff.dk/en/apply-for-funding/see-what-you-can-apply-for/current-funding-opportunities
+  note: Limits apply to how many DFF applications you can submit per year.
+
+- id: dff-intl-postdoc-2027
+  title: DFF-International Postdoctoral Grant 2027
+  funder: Independent Research Fund Denmark (DFF)
+  region: dk
+  kind: public
+  type: individual
+  stage: [phd, postdoc]
+  deadline: 2027-10-05T12:00:00+02:00
+  status: estimated
+  link: https://dff.dk/en/apply-for-funding/see-what-you-can-apply-for/current-funding-opportunities
+
+# ---------- Denmark: private foundations ----------
+
+- id: villum-yi-2027
+  title: Villum Young Investigator 2027
+  funder: Villum Foundation
+  region: dk
+  kind: private
+  type: individual
+  stage: [early]
+  deadline: 2027-06-17T13:00:00+02:00
+  status: estimated
+  amount: Up to DKK 9M for 5 years (2026 call)
+  link: https://villumfonden.dk/en/group/grantsubarea/villum-young-investigator
+  note: 2–8 years of research experience after PhD. Technical and natural sciences. Deadline is usually mid-June.
