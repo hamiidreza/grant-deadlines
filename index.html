@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Grant deadlines · EU and Denmark</title>
-<meta name="description" content="Countdowns to EU and Danish research funding deadlines, with filters by region, career stage and grant type.">
+<title>CS grant deadlines · EU and Denmark</title>
+<meta name="description" content="Countdowns to EU and Danish research funding deadlines for computer science, with filters by region, career stage and grant type.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏳</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -195,8 +195,8 @@ footer { padding: 3rem 0 4rem; font-size: .875rem; color: var(--muted); }
 <body>
 <div class="wrap">
   <header>
-    <h1>Grant deadlines</h1>
-    <p class="lede">Research funding calls from the EU and Danish foundations, sorted by when they close. Fork it, filter it, and send a pull request when a date changes.</p>
+    <h1>CS grant deadlines</h1>
+    <p class="lede">Research funding calls for computer science, from the EU and Danish funders, sorted by when they close. Fork it, filter it, and send a pull request when a date changes.</p>
     <p class="tz" id="tz"></p>
     <p class="tz" id="updated" hidden></p>
   </header>
@@ -239,7 +239,7 @@ const REPO = "hamiidreza/grant-deadlines";
 
 const REGIONS = { eu: "EU", dk: "Denmark" };
 const STAGES = { phd: "PhD", postdoc: "Postdoc", early: "Early career", mid: "Mid career", senior: "Senior" };
-const TYPES = { individual: "Individual", consortium: "Consortium", institutional: "Institutional" };
+const TYPES = { individual: "Individual", consortium: "Consortium" };
 const STATUS = { confirmed: "Confirmed", indicative: "Indicative", estimated: "Estimated" };
 
 const state = { q: "", region: new Set(), stage: new Set(), type: new Set(), showClosed: false, hideEst: false };

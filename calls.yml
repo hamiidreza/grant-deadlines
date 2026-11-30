@@ -1,4 +1,6 @@
-# Grant calls shown on the site.
+# Grant calls for computer science researchers in Denmark and the EU.
+# Only add calls a CS researcher can apply for (field-open, or explicitly covering
+# computer science, data science, AI, security, etc.).
 #
 # One entry per call. Required fields: id, title, funder, region, deadline, status, link.
 #
@@ -9,7 +11,7 @@
 #   deadline: ISO 8601 with UTC offset, in the funder's own timezone,
 #             e.g. 2027-01-12T17:00:00+01:00 (Brussels winter) or +02:00 (summer)
 #   stage:    any of phd, postdoc, early, mid, senior  (leave out if open to all)
-#   type:     individual | consortium | institutional
+#   type:     individual | consortium
 #   amount:   free text, optional
 #   note:     free text, optional – eligibility hints, internal deadlines, etc.
 
@@ -104,27 +106,7 @@
   link: https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks
   note: Consortium of organisations from at least three countries.
 
-- id: msca-cofund-2027
-  title: MSCA COFUND 2027 (doctoral)
-  funder: European Commission (MSCA)
-  region: eu
-  kind: public
-  type: institutional
-  deadline: 2027-04-06T17:00:00+02:00
-  status: indicative
-  link: https://marie-sklodowska-curie-actions.ec.europa.eu/actions/cofund
-  note: Applied for by institutions to co-fund doctoral programmes.
 
-- id: msca-cefs-2027
-  title: MSCA Choose Europe for Science 2027 (postdoctoral)
-  funder: European Commission (MSCA)
-  region: eu
-  kind: public
-  type: institutional
-  deadline: 2027-04-06T17:00:00+02:00
-  status: indicative
-  link: https://marie-sklodowska-curie-actions.ec.europa.eu/actions/cofund
-  note: Institutional postdoctoral programmes.
 
 - id: msca-se-2027
   title: MSCA Staff Exchanges 2027
@@ -137,17 +119,6 @@
   status: indicative
   link: https://marie-sklodowska-curie-actions.ec.europa.eu/actions/staff-exchanges
 
-- id: msca-citizens-2027
-  title: MSCA and Citizens 2027
-  funder: European Commission (MSCA)
-  region: eu
-  kind: public
-  type: institutional
-  deadline: 2027-06-08T17:00:00+02:00
-  status: indicative
-  amount: About €100k–€350k per project
-  link: https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-curie-actions/msca-and-citizens_en
-  note: Public outreach events such as European Researchers' Night.
 
 - id: msca-pf-2027
   title: MSCA Postdoctoral Fellowships 2027
@@ -223,3 +194,183 @@
   amount: Up to DKK 9M for 5 years (2026 call)
   link: https://villumfonden.dk/en/group/grantsubarea/villum-young-investigator
   note: 2–8 years of research experience after PhD. Technical and natural sciences. Deadline is usually mid-June.
+
+- id: villum-investigator-2027
+  title: Villum Investigator 2027
+  funder: Villum Foundation
+  region: dk
+  kind: private
+  type: individual
+  stage: [senior]
+  deadline: 2027-08-25T13:00:00+02:00
+  status: estimated
+  link: https://villumfonden.dk/en/group/grantsubarea/villum-investigator
+  note: For established research leaders in technical and natural sciences. Usually late August, not every year; check whether there is a 2027 round.
+
+- id: carlsberg-intl-fellowships-2027
+  title: Carlsberg Internationalisation Fellowships 2027
+  funder: Carlsberg Foundation
+  region: dk
+  kind: private
+  type: individual
+  stage: [postdoc]
+  deadline: 2027-04-01T16:00:00+02:00
+  status: confirmed
+  amount: Full salary plus DKK 8,000 per month for running costs
+  link: https://carlsbergfondet.dk/en/applicant/internationalisation-fellowships
+  note: Postdoc abroad at a leading institution, then back in Denmark. Call opens 30 January 2027.
+
+- id: carlsberg-reintegration-2027
+  title: Carlsberg Reintegration Fellowships 2027
+  funder: Carlsberg Foundation
+  region: dk
+  kind: private
+  type: individual
+  stage: [postdoc]
+  deadline: 2027-09-01T16:00:00+02:00
+  status: estimated
+  amount: Full salary plus DKK 8,000 per month for running costs
+  link: https://carlsbergfondet.dk/en/applicant/reintegration-fellowships
+  note: Two-year postdoc in Denmark after a research stay abroad. The 2026 deadline was 1 September.
+
+- id: carlsberg-semper-ardens-accomplish-2027
+  title: "Carlsberg Semper Ardens: Accomplish 2027"
+  funder: Carlsberg Foundation
+  region: dk
+  kind: private
+  type: individual
+  stage: [senior]
+  deadline: 2027-09-01T16:00:00+02:00
+  status: indicative
+  amount: DKK 10–13M
+  link: https://carlsbergfondet.dk/ansoeger/semper-ardens-accomplish/
+  note: Call opens 31 May 2027. Only one application per Carlsberg call across all grant types.
+
+- id: nnf-ds-collab-2027
+  title: NNF Data Science Collaborative Research Projects 2027
+  funder: Novo Nordisk Foundation
+  region: dk
+  kind: private
+  type: consortium
+  stage: [early, mid, senior]
+  deadline: 2027-03-16T14:00:00+01:00
+  status: estimated
+  amount: DKK 14–40M over 5 years (scales with number of partners)
+  link: https://datascience.novonordiskfonden.dk/funding-opportunities/
+  note: Data scientists (incl. computer science, AI, cyber security) collaborating with domain experts. Usually a March deadline.
+
+- id: nnf-ds-investigator-2027
+  title: NNF Data Science Investigator 2027 (Emerging, Ascending, Distinguished)
+  funder: Novo Nordisk Foundation
+  region: dk
+  kind: private
+  type: individual
+  stage: [early, mid, senior]
+  deadline: 2027-07-14T14:00:00+02:00
+  status: estimated
+  link: https://novonordiskfonden.dk/en/grant/data-science-investigator-programme/
+  note: Research leaders based in Denmark in data science and computational science. Three separate calls by career stage. The 2026 deadline was 15 July.
+
+- id: auff-nova-2027
+  title: AUFF NOVA 2027
+  funder: Aarhus University Research Foundation (AUFF)
+  region: dk
+  kind: private
+  type: individual
+  stage: [early, mid, senior]
+  deadline: 2027-09-09T12:00:00+02:00
+  status: estimated
+  amount: Up to DKK 2.5M plus overhead (2026)
+  link: https://auff.au.dk/en/grants/auff-nova
+  note: Aarhus University only. Permanent staff, including tenure-track assistant professors. The 2026 deadline was 10 September.
+
+- id: auff-mobility-2027
+  title: AUFF International Mobility 2027
+  funder: Aarhus University Research Foundation (AUFF)
+  region: dk
+  kind: private
+  type: individual
+  stage: [postdoc, early, mid, senior]
+  deadline: 2027-09-16T12:00:00+02:00
+  status: estimated
+  link: https://auff.au.dk/en/
+  note: Aarhus University only. Funding for research stays abroad. The 2026 deadline was 17 September.
+
+- id: aias-auff-2027
+  title: AIAS-AUFF Fellowships (start 2028)
+  funder: Aarhus Institute of Advanced Studies / AUFF
+  region: dk
+  kind: private
+  type: individual
+  stage: [postdoc, early]
+  deadline: 2027-11-02T12:00:00+01:00
+  status: estimated
+  link: https://aias.au.dk/opportunities-at-aias/aias-auff-fellowships
+  note: 23-month fellowships at Aarhus for researchers 2–10 years after PhD, any discipline. The 2026 deadline was 3 November.
+
+# ---------- Denmark: Innovation Fund Denmark ----------
+
+- id: ifd-grand-solutions-2027
+  title: IFD Grand Solutions 2027 (phase 1, thematic calls)
+  funder: Innovation Fund Denmark
+  region: dk
+  kind: public
+  type: consortium
+  stage: [early, mid, senior]
+  deadline: 2027-03-02T12:00:00+01:00
+  status: estimated
+  amount: DKK 5–30M per project
+  link: https://innovationsfonden.dk/en/programmes
+  note: Research–industry consortia. Thematic calls usually close in early March, the open call in June. Check which 2027 themes fit digital tech and security.
+
+- id: ifd-industrial-postdoc-spring-2027
+  title: IFD Industrial Postdoc (spring 2027)
+  funder: Innovation Fund Denmark
+  region: dk
+  kind: public
+  type: individual
+  stage: [postdoc]
+  deadline: 2027-03-11T12:00:00+01:00
+  status: estimated
+  amount: About DKK 1.2M (earlier rounds)
+  link: https://innovationsfonden.dk/en/programmes
+  note: Postdoc split between a company and a university. Usually deadlines in March and September.
+
+# ---------- European Innovation Council ----------
+
+- id: eic-pathfinder-open-2027
+  title: EIC Pathfinder Open 2027 (stage 1)
+  funder: European Innovation Council
+  region: eu
+  kind: public
+  type: consortium
+  stage: [mid, senior]
+  deadline: 2027-02-25T17:00:00+01:00
+  status: confirmed
+  amount: Up to €4M (2026 figure)
+  link: https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en
+  note: New two-stage process. Stage 1 is a short proposal of up to 10 pages. At least 3 partners from 3 different EU or associated countries.
+
+- id: eic-pathfinder-open-2027-s2
+  title: EIC Pathfinder Open 2027 (stage 2, invited only)
+  funder: European Innovation Council
+  region: eu
+  kind: public
+  type: consortium
+  stage: [mid, senior]
+  deadline: 2027-09-16T17:00:00+02:00
+  status: confirmed
+  link: https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en
+  note: Full proposals from applicants who pass stage 1, followed by interviews.
+
+- id: eic-pathfinder-challenges-2027
+  title: EIC Pathfinder Challenges 2027
+  funder: European Innovation Council
+  region: eu
+  kind: public
+  type: consortium
+  stage: [mid, senior]
+  deadline: 2027-09-29T17:00:00+02:00
+  status: confirmed
+  link: https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en
+  note: Three topic-specific challenges, one on quantum computing, communication and sensing. Single applicants and pairs may also apply. Check whether a topic fits your work.

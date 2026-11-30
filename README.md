@@ -1,6 +1,6 @@
-# Grant deadlines
+# CS grant deadlines
 
-Countdowns to research funding deadlines from the EU (ERC, MSCA, …) and Danish funders (DFF, Villum, …), with filters by region, career stage and grant type.
+Countdowns to research funding deadlines for computer science researchers, from the EU (ERC, MSCA, …) and Danish funders (DFF, Villum, …), with filters by region, career stage and grant type, and one-click calendar export.
 
 Live site: https://hamiidreza.github.io/grant-deadlines/
 
@@ -12,7 +12,7 @@ Live site: https://hamiidreza.github.io/grant-deadlines/
 
 ## Add or fix a call
 
-Edit `calls.yml` and open a pull request. Each entry looks like this:
+Edit `calls.yml` and open a pull request. Only add calls that computer science researchers can apply for: calls open to all fields, or ones that explicitly cover computer science, data science, AI, security and similar. Each entry looks like this:
 
 ```yaml
 - id: erc-cog-2027                 # unique, lowercase, used in links and calendar files
@@ -20,7 +20,7 @@ Edit `calls.yml` and open a pull request. Each entry looks like this:
   funder: European Research Council
   region: eu                       # eu | dk
   kind: public                     # public | private
-  type: individual                 # individual | consortium | institutional
+  type: individual                 # individual | consortium
   stage: [mid]                     # phd, postdoc, early, mid, senior; leave out if open to all
   deadline: 2027-01-12T17:00:00+01:00   # funder's local time with its UTC offset
   status: confirmed                # confirmed | indicative | estimated
